@@ -1,0 +1,8 @@
+{
+  "name": "Setu Civic Operations Platform",
+  "description": "A comprehensive Indian civic tech operations platform featuring AI-driven intake verification, CPGRAMS SLA-based automatic escalations with time acceleration, before-after resolution proof verification, and predictive monsoon waterlogging intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
